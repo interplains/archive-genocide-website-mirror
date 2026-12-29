@@ -2,6 +2,17 @@
 
 All notable changes to the Archive Genocide Website Mirror are recorded here.
 
+## v1.3.1 — 2026-12-29
+
+- **Update your data: run `get-data` again** (`bash get-data.sh`, or `get-data.cmd` on Windows). The archive now holds
+  270,245 records (150,456 videos, 119,789 photos, 10,215 text posts). A fresh `get-data` also drops items that have
+  been removed from the archive since your last update, so your mirror shows exactly what the site shows. Checked end
+  to end on today's data: the signed data manifest verifies, and the viewer, search, share links and volume discovery
+  all pass.
+- **Footage added since the last volume** (about 65,000 items, mostly December 2026) is not in a released torrent yet.
+  Those cards show "Not in your downloaded volumes yet", with the caption, date and source complete.
+- No change to the torrents: Volumes 1–3 and Gaza Vol 3 are unchanged. The bundled `victims.json` is current.
+
 ## v1.3.0 — 2026-11-21
 
 - **Works with today's archive data** (208,908 records, including the October 2026 additions). Checked end to end:
